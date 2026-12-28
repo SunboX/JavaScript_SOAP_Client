@@ -1,6 +1,8 @@
 JavaScript SOAP Client
 ======================
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 A JavaScript SOAP Client based on Code by Matteo Casati - http://www.guru4.net/
 
 License: [Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/)
